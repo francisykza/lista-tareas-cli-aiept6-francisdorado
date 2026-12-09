@@ -1,0 +1,7 @@
+[project]
+name = "lista-de-tareas-cli"
+version = "0.1.0"
+description = "Lista de tareas CLI en Python (libreria estandar)"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
